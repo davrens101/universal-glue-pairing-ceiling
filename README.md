@@ -1,3 +1,7 @@
+Maintained by Davis Rens (author). Originally published as SuperMatics-Inc/universal-glue-pairing-ceiling; archived copy with full history. Licence unchanged.
+
+Zenodo: <https://doi.org/10.5281/zenodo.24372930>
+
 # What a glue moment bounds in linear Eliashberg theory
 
 The same retarded interaction that drives pairing can also broaden the electronic states that pair. This paper bounds the linear onset on a positive reflected normal branch using the total positive spectral moment, not the phonon moment alone. The sharp scalar result requires matched pairing and normal equations. The tighter coupled bound is for finite-channel models meeting the folded normal-kernel hypotheses for centered branches or the causal-propagator and imaginary normal-equation hypotheses for shifted branches (Theorems 3 and 4); centering or causality alone is not enough. The projected Coulomb divergence is not a full-momentum instability, and none of these bounds is a measured transition temperature.
