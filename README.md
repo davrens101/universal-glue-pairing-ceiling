@@ -1,10 +1,11 @@
-Maintained by Davis Rens (author). Archived copy with full history. Licence unchanged.
-
-Zenodo: <https://doi.org/10.5281/zenodo.24372930>
-
-Files edited after release (README.md, CITATION.cff and the CI workflow) are excluded from manifest checks.
-
 # What a glue moment bounds in linear Eliashberg theory
+
+Inspect which spectral moment controls a bound on linear onset on the positive reflected Eliashberg branch.
+
+**Preprint, sole author: Davis Rens.** Lean covers the finite core only.
+
+[Replay and finite certificates](#source-replay-and-license)
+
 
 The same retarded interaction that drives pairing can also broaden the electronic states that pair. This paper bounds the linear onset on a positive reflected normal branch using the total positive spectral moment, not the phonon moment alone. The sharp scalar result requires matched pairing and normal equations. The tighter coupled bound is for finite-channel models meeting the folded normal-kernel hypotheses for centered branches or the causal-propagator and imaginary normal-equation hypotheses for shifted branches (Theorems 3 and 4); centering or causality alone is not enough. The projected Coulomb divergence is not a full-momentum instability, and none of these bounds is a measured transition temperature.
 
@@ -109,3 +110,7 @@ printf 'PASS Tectonic (exit 0)\n'
 Replay code, finite Lean files, proof documentation and the [figure generator](figures/build_figures.py) are licensed under Apache-2.0. The manuscript source, bibliography, manuscript PDF and both [standalone figures](figures/) in PDF and PNG format are licensed under CC-BY-4.0. See [LICENSE](LICENSE) for the file list and license terms.
 
 AI agents generated proofs, certificates, code, and manuscript drafts and edits under D. Rens' direction and review.
+
+AI agents drafted code, proofs and manuscripts under my review; disclosed in each paper.
+
+Files edited after release (README.md, CITATION.cff and the CI workflow) are excluded from manifest checks.
