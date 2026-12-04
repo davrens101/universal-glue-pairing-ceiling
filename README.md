@@ -1,6 +1,8 @@
-Maintained by Davis Rens (author). Originally published as SuperMatics-Inc/universal-glue-pairing-ceiling; archived copy with full history. Licence unchanged.
+Maintained by Davis Rens (author). Archived copy with full history. Licence unchanged.
 
 Zenodo: <https://doi.org/10.5281/zenodo.24372930>
+
+Files edited after release (README.md, CITATION.cff and the CI workflow) are excluded from manifest checks.
 
 # What a glue moment bounds in linear Eliashberg theory
 
@@ -36,11 +38,11 @@ Figure: CC-BY-4.0 (see [LICENSE](LICENSE)).
 
 ## Source, replay, and license
 
-Research record: [What a glue moment bounds in linear Eliashberg theory](https://supermatics.io/research/universal-glue-pairing-ceiling).
+Research record: [What a glue moment bounds in linear Eliashberg theory](https://doi.org/10.5281/zenodo.24372930).
 
 Repository manuscript: [`main.pdf`](main.pdf), 20 pages, 229,554 bytes. SHA-256: `5996e70bb5b843f5c41ab1046406c7778cdbd4ae2b3cff05af2b3ef299e84fdc`. This fingerprint identifies the repository copy, not the DOI deposit.
 
-`main.tex` and `refs.bib` are the source for `main.pdf`. `RIGOR.md` and the five proof subdirectories give the analytic arguments and their scope. The paper is [10.5281/zenodo.24372930](https://doi.org/10.5281/zenodo.24372930), with [replay supplement 10.5281/zenodo.24372929](https://doi.org/10.5281/zenodo.24372929) and [source repository](https://github.com/SuperMatics-Inc/universal-glue-pairing-ceiling). The admitted shifted-fold PDF was `e6f6ab735e3999a720482d5bd639f4a75c3bc45d994e168a5cdcc8a9845be2ed`; release staging fills only its three publication macros. The sharp scalar result is imported from the finite-band companion [preprint](https://doi.org/10.5281/zenodo.24364879), with its own [supplement](https://doi.org/10.5281/zenodo.24364881).
+`main.tex` and `refs.bib` are the source for `main.pdf`. `RIGOR.md` and the five proof subdirectories give the analytic arguments and their scope. The paper is [10.5281/zenodo.24372930](https://doi.org/10.5281/zenodo.24372930), with [replay supplement 10.5281/zenodo.24372929](https://doi.org/10.5281/zenodo.24372929) and [source repository](https://github.com/davrens101/universal-glue-pairing-ceiling). The admitted shifted-fold PDF was `e6f6ab735e3999a720482d5bd639f4a75c3bc45d994e168a5cdcc8a9845be2ed`; release staging fills only its three publication macros. The sharp scalar result is imported from the finite-band companion [preprint](https://doi.org/10.5281/zenodo.24364879), with its own [supplement](https://doi.org/10.5281/zenodo.24364881).
 
 The strict bound with coefficient `U = sqrt(6466219/3576050)/(2 pi)` is not claimed to be sharp. It applies to the finite-channel centered and causal shifted models under the respective normal-equation and comparison hypotheses in the table above. Causality of the glue alone is insufficient: the effective normal frequency in each shifted channel must be an upper-half-plane self-map. Sharpness for full coupled relative-real solutions and whether shifts can raise onset above the centered class remain open. The unrestricted external-shift witness attains the sharp coefficient `1/(pi sqrt(2))` in the limit but fails the Schwarz-Pick condition. These are linearized onset bounds, not bounds on exact Hamiltonian transitions or measurements. The preprint is not peer reviewed.
 
